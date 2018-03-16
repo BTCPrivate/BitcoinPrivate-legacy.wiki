@@ -1,0 +1,1 @@
+Please see https://github.com/z-classic/zclassic/wiki/Blockchain-Parameters for a comprehensive list of BTCP blockchain params.
